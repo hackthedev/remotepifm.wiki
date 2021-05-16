@@ -1,1 +1,1 @@
-Welcome to the remotepifm wiki!
+Here I'm going to explain important topics and try to explain some of the code's functionality. The Documentation is still in development as you might see. 
