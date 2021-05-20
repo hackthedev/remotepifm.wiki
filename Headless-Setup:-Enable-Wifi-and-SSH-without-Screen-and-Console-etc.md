@@ -1,5 +1,5 @@
 ## Setup Wifi
-In order to connect to a Wifi Network, you'd have to create a file called `wpa_supplicant.conf` with the following contents. Don't forget to change the `country` variable to your local code.
+In order to connect to a Wifi Network, you'd have to create a file called `wpa_supplicant.conf` with the following contents. Don't forget to change the `country` variable to your local code. Country Codes can be found [here](https://www.arubanetworks.com/techdocs/InstantWenger_Mobile/Advanced/Content/Instant%20User%20Guide%20-%20volumes/Country_Codes_List.htm)
 ```
 ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
 update_config=1
